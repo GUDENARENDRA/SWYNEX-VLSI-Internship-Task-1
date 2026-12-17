@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Output = 1,Output = 1,PASS,Valid binary inputs; truth-table equation evaluated
+T02,Missing or empty input,Reject input; do not compute output,Rejected: input_b must be 0 or 1; received None,PASS,Rejected: input_b must be 0 or 1; received None
+T03,Constraint violation,Reject input; do not compute output,Rejected: input_a must be 0 or 1; received 2,PASS,Rejected: input_a must be 0 or 1; received 2

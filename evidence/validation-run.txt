@@ -1,0 +1,4 @@
+Practice records checked: 16
+Practice records passed: 16
+Task validation cases passed: 3/3
+Outputs: output/practice-validation.csv, output/validation-results.csv
